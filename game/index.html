@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BEACON DEBT — fly darker to light the coast</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #02070f;
+    overflow: hidden;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  #stage {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at 50% 40%, #07182e 0%, #02070f 70%);
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    box-shadow: 0 0 80px rgba(255, 183, 3, 0.08), 0 0 0 1px rgba(120, 170, 220, 0.15);
+    cursor: crosshair;
+  }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="cv" width="1280" height="720"></canvas></div>
+<script src="src/rng.js"></script>
+<script src="src/data-codex.js"></script>
+<script src="src/flight-model.js"></script>
+<script src="src/chase-camera.js"></script>
+<script src="src/world-coast.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/landing-grader.js"></script>
+<script src="src/crash-report.js"></script>
+<script src="src/render-scene.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/screens.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
